@@ -1716,7 +1716,15 @@
         "love-and-service",
         "hope-and-encouragement"
       ],
-      "videos": [],
+      "videos": [
+        {
+          "id": "kK1Gc4FyCkw",
+          "kind": "short",
+          "title": "She Was Unfaithful. God Told Him to Love Her Again. | Hosea",
+          "uploadDate": "2026-12-13",
+          "uploadDateSource": "Public YouTube watch page uploadDate metadata, verified December 13, 2026"
+        }
+      ],
       "prayer": "Heavenly Father, You know how often we have enjoyed Your gifts and forgotten You. Forgive us. Thank You for loving us while we were still far from You and for sending Jesus to bring us home. Help us to be honest with You about the things we find hard to give up. Give us courage to tell the truth and patience with those we have hurt. Please stay close to those who have been betrayed. Teach us to use what You have given us to care for one another. In Jesus’ name, Amen.",
       "publishedDate": "2026-12-13"
     },
